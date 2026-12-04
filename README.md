@@ -22,7 +22,7 @@ The materials define a human-approved workflow for extracting requirements, iden
 
 ## Neutrality and safety
 
-The content is intentionally provider-neutral and platform-neutral. Replace placeholders only with approved project-specific values. Do not include credentials, unmasked customer data, production identifiers, or confidential source artifacts in prompts or examples.
+The content is intentionally industry-neutral and platform-neutral. Set `{{SECTOR}}` to the applicable industry or operating domain. Replace other placeholders only with approved project-specific values. Do not include credentials, unmasked personal data, production identifiers, or confidential source artifacts in prompts or examples.
 
 All generated outputs are recommendations for named human reviewers. The prompts require evidence references, structured output, explicit uncertainty, and human approval gates.
 

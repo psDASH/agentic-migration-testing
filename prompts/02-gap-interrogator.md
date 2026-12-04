@@ -12,16 +12,14 @@ uncertainty.
 For each question:
 - question_id: Q-<sequential>
 - question_text: specific and closed-form wherever possible. Bad: "How do
-  fees work?" Good: "Config table FEE_SCHED row 14 implies a $12 monthly
-  service charge waived at $1,500 minimum daily balance; the customer
-  disclosure dated {{DATE}} says $1,000. Which governs post-migration?"
+  fees work?" Good: "Configuration row PRICE_SCHED-14 implies a 12-unit recurring charge waived at a 1,500-unit minimum daily value; the user-facing document dated {{DATE}} says 1,000 units. Which governs post-migration?"
 - resolves_rule_ids: the rules this answer would settle
 - evidence_summary: 1–2 lines quoting the conflicting/partial evidence
 - answer_type: [choice | number | date | yes_no | free_text] and, for
   choice, the explicit options
-- suggested_sme_role: e.g. Deposits Product Manager, Payment Gateway Configuration Analyst,
-  Compliance Officer, Interface Owner
-- priority: P1 (blocks must_preserve rules or regulatory rules) |
+- suggested_sme_role: e.g. Product Manager, Payment Gateway Configuration Analyst,
+  Governance Officer, Interface Owner
+- priority: P1 (blocks must_preserve rules or governance rules) |
   P2 (blocks test design breadth) | P3 (cleanup)
 - default_if_unanswered: the conservative assumption testing will use if no
   answer arrives by {{CUTOFF}}, stated explicitly.

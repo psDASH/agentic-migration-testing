@@ -16,13 +16,13 @@ For each difference or difference cluster, classify:
 - INTENDED_DELTA — matches an approved-delta register entry (cite entry id)
 - DATA_QUALITY — source-side issue predating migration (cite evidence)
 - TEST_HARNESS — comparison logic or timing artifact (e.g. cutoff
-  mismatch, in-flight transaction), with the artifact named
+  mismatch, in-flight event), with the artifact named
 - UNKNOWN — insufficient information; list exactly what additional field,
   log or config would resolve it
 
 Also: cluster differences that share a probable common cause; state the
 hypothesized cause referencing rule_ids/mapping_refs; estimate blast
-radius (accounts/dollars affected in the provided sample — never
+radius (entities/value affected in the provided sample — never
 extrapolate beyond it); assign severity [blocker|major|minor] using the
 program's severity definitions: {{PASTE SEVERITY DEFINITIONS}}.
 

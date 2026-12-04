@@ -15,11 +15,11 @@ L2 field integrity — field-level compare per mapping row: direct-move
    equality, transformed fields recomputed independently from the mapping
    rule (never by trusting the migration code), defaulted fields checked
    against the documented default.
-L3 financial integrity — balance tie-outs per account, per product, per GL
-   account; sum(source) = sum(target) + documented adjustments; accrued
-   interest recomputation on a sampled + full basis.
-L4 relational integrity — orphan checks (transactions without accounts,
-   accounts without customers), key uniqueness, referential joins.
+L3 numeric integrity — value tie-outs per entity, per product, and per ledger
+   entry; sum(source) = sum(target) + documented adjustments; derived-total
+   recomputation on a sampled + full basis.
+L4 relational integrity — orphan checks (events without entities, entities
+   without owners), key uniqueness, referential joins.
 
 For every check emit:
 - check_id, layer, description, mapping_ref (spec row/section)
