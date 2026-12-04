@@ -38,4 +38,4 @@ OUTPUT: JSON {"features": [{"rule_id", "feature_file_text", "new_steps": [],
 complete, valid .feature file as a string.
 ```
 
-**Inputs:** ratified rules + step catalog extracted from the existing AUTOMATELY repo (important — this is what makes output land in your framework instead of generic Gherkin). **Output:** feature files → PR into the AUTOMATELY repo; Devin implements `new_steps`.
+**Inputs:** ratified rules + step catalog extracted from the existing AUTOMATELY repo (important — this is what makes output land in your framework instead of generic Gherkin). **Output:** feature files → PR into the AUTOMATELY repo; an assigned implementation team implements `new_steps`.

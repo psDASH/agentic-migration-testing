@@ -1,6 +1,6 @@
-## Devin task prompts (executor, not designer)
+## Executor task prompts (implementation, not design)
 
-Devin works from tickets, not system prompts. Reusable task templates:
+The implementation team works from tickets, not system prompts. Reusable task templates:
 
 ```
 1) IMPLEMENT STEPS: "In repo {{AUTOMATELY_REPO}}, implement Python step
